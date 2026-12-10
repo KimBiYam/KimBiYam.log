@@ -27,3 +27,7 @@ overrides:
   '@babel/core@<7.29.1': ^7.29.1
   '@babel/helpers@<7.26.10': ^7.29.10
   '@babel/runtime@<7.26.10': ^7.29.2
+  proxy-addr@<2.0.8: ^2.0.8
+  body-parser@^1: ^1.20.9
+  ip-address@<10.7.4: ^10.7.4
+  glob@^13: ^14.0.6
