@@ -1,8 +1,9 @@
 import 'server-only';
 
+import { readFileSync } from 'fs';
 import { join } from 'path';
 
-import sizeOf from 'image-size';
+import { imageSize } from 'image-size';
 
 import { PostImageSize } from '../types';
 
@@ -31,7 +32,7 @@ export const getPostImageSizes = (postContentHtml: string) => {
     const filePath = join(process.cwd(), 'public', sizeSrc);
 
     try {
-      const { width, height } = sizeOf(filePath);
+      const { width, height } = imageSize(readFileSync(filePath));
       if (width !== undefined && height !== undefined) {
         imageSizes[src] = { width, height };
       }
